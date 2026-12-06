@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MAISON NOVA : affiches décoratives minimalistes et décoration aux couleurs naturelles.">
+  <title>MAISON NOVA — La maison, simplement.</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,sans-serif;background:#f8f6f0;color:#333}
+    header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:#fff}
+    .logo{font-size:23px;font-weight:bold;letter-spacing:3px}
+    nav a{margin-left:18px;color:#444;text-decoration:none}
+    .hero{text-align:center;padding:85px 20px;background:#e9e5d9}
+    .hero h1{font-size:clamp(34px,6vw,58px);margin:0 0 15px}
+    .hero p{font-size:18px}
+    .button{display:inline-block;background:#65735d;color:white;padding:14px 25px;text-decoration:none;border-radius:4px;margin-top:15px}
+    main{max-width:1100px;margin:auto;padding:55px 20px}
+    h2{text-align:center;font-size:30px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:35px}
+    .product{background:white;padding:15px;border-radius:8px;text-align:center}
+    .art{height:230px;display:grid;place-items:center;background:linear-gradient(145deg,#eee7d9,#d9dfd0);color:#65735d;font-family:Georgia,serif;font-size:26px}
+    .product h3{margin-bottom:7px}
+    .price{font-weight:bold;color:#65735d}
+    .about{text-align:center;line-height:1.7;max-width:650px;margin:55px auto}
+    footer{text-align:center;padding:30px;background:#e9e5d9;font-size:14px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MAISON NOVA</div>
+    <nav><a href="#collection">Collection</a><a href="#histoire">Notre univers</a></nav>
+  </header>
+  <section class="hero">
+    <h1>La maison, simplement.</h1>
+    <p>Des affiches minimalistes pour un intérieur qui vous ressemble.</p>
+    <a class="button" href="#collection">Découvrir la collection</a>
+  </section>
+  <main>
+    <section id="collection">
+      <h2>Notre collection</h2>
+      <div class="products">
+        <article class="product"><div class="art">Équilibre</div><h3>Affiche Équilibre</h3><p>Une composition abstraite aux tons naturels.</p><p class="price">12,90 €</p></article>
+        <article class="product"><div class="art">Botanique</div><h3>Affiche Botanique</h3><p>Une inspiration végétale et apaisante.</p><p class="price">12,90 €</p></article>
+        <article class="product"><div class="art">Douce Maison</div><h3>Affiche Douce Maison</h3><p>Une création typographique chaleureuse.</p><p class="price">10,90 €</p></article>
+        <article class="product"><div class="art">Horizon</div><h3>Affiche Horizon</h3><p>Des formes graphiques et harmonieuses.</p><p class="price">12,90 €</p></article>
+        <article class="product"><div class="art">Soleil</div><h3>Affiche Soleil</h3><p>Une illustration lumineuse et minimaliste.</p><p class="price">10,90 €</p></article>
+        <article class="product"><div class="art">Harmonie</div><h3>Pack Harmonie</h3><p>Trois affiches assorties.</p><p class="price">27,90 €</p></article>
+      </div>
+    </section>
+    <section class="about" id="histoire">
+      <h2>Notre univers</h2>
+      <p>MAISON NOVA imagine un univers de décoration simple, doux et intemporel. Des couleurs naturelles et des créations minimalistes pour donner du caractère à votre intérieur.</p>
+    </section>
+  </main>
+  <footer>MAISON NOVA — La maison, simplement.<br>Catalogue de présentation. Commandes et paiements non disponibles pour le moment.</footer>
+</body>
+</html>
